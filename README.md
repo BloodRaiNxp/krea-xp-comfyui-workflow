@@ -4,9 +4,9 @@ A text-to-image ComfyUI workflow for FLUX.1 Krea [dev]. It includes three option
 
 by BloodRaiNxp
 
-![Workflow overview](images/WorkFlow.png)
+![Workflow overview](images/download%20%281%29.png)
 
-![Example output](images/example.png)
+![Example output](images/download.png)
 
 ## Requirements
 
