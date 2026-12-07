@@ -101,6 +101,6 @@ To turn it off: right-click the group title and choose **Bypass Group Nodes**.
 
 ## License
 
-This workflow is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You're free to use, share and adapt it, including commercially, as long as you credit **BloodRaiNxp** ([@BloodRaiNxp on X](https://x.com/BloodRaiNxp)).
+This workflow is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You're free to use, and share, including commercially, as long as you credit **BloodRaiNxp** ([@BloodRaiNxp on X](https://x.com/BloodRaiNxp)).
 
 FLUX.1 Krea [dev] itself is a Black Forest Labs model with a [separate non-commercial licence](https://huggingface.co/black-forest-labs/FLUX.1-Krea-dev).
