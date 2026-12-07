@@ -1,4 +1,4 @@
-# Krea_xp — FLUX.1 Krea [dev] ComfyUI Workflow
+# 🖤 FLUX.1 Krea [dev] Workflow: 3 LoRA Slots + Reference Image
 
 A text-to-image ComfyUI workflow for FLUX.1 Krea [dev]. It includes three optional LoRA slots, a reference-image path, and a 1.5x detail upscale pass. Both optional groups start bypassed, so a first run is plain text-to-image. No custom nodes are required.
 
